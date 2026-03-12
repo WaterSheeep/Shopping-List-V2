@@ -1,0 +1,136 @@
+{    
+    
+    
+    "items": {
+        "Id_1": {
+            "name": "Milk",
+            "favorite": false,
+            "hated": false,
+            "image_src": "assets/milk.jpg",
+            "market": {
+                "market1": {"price": 3.50, "location": "Aisle 1"},
+                "market2": {"price": 3.75, "location": "Dairy Section"}
+            },
+            "description": "A gallon of whole milk."
+        },
+        "Id_2": {
+            "name": "Bread",
+            "favorite": true,
+            "hated": false,
+            "image_src": "assets/bread.jpg",
+            "market": {
+                "market1": {"price": 2.25, "location": "Aisle 3"},
+                "market2": {"price": 2.50, "location": "Bakery"}
+            },
+            "description": "A loaf of whole wheat bread."
+        },
+        "Id_3": {
+            "name": "Eggs",
+            "favorite": false,
+            "hated": false,
+            "image_src": "assets/eggs.jpg",
+            "market": {
+                "market1": {"price": 2.00, "location": "Aisle 1"},
+                "market2": {"price": 2.10, "location": "Dairy Section"}
+            },
+            "description": "A dozen large brown eggs."
+        },
+        "Id_4": {
+            "name": "Cheese",
+            "favorite": true,
+            "hated": false,
+            "image_src": "assets/cheese.jpg",
+            "market": {
+                "market1": {"price": 5.00, "location": "Aisle 2"},
+                "market2": {"price": 5.50, "location": "Deli"}
+            },
+            "description": "A block of sharp cheddar cheese."
+        },
+        "Id_5": {
+            "name": "Apples",
+            "favorite": false,
+            "hated": false,
+            "image_src": "assets/apples.jpg",
+            "market": {
+                "market1": {"price": 0.75, "location": "Produce"},
+                "market2": {"price": 0.80, "location": "Produce Section"}
+            },
+            "description": "A pound of fresh Gala apples."
+        },
+        "Id_6": {
+            "name": "Chicken Breast",
+            "favorite": false,
+            "hated": false,
+            "image_src": "assets/chicken.jpg",
+            "market": {
+                "market1": {"price": 8.00, "location": "Meat Dept"},
+                "market2": {"price": 8.50, "location": "Butcher"}
+            },
+            "description": "A pack of boneless, skinless chicken breasts."
+        },
+        "Id_7": {
+            "name": "Rice",
+            "favorite": false,
+            "hated": true,
+            "image_src": "assets/rice.jpg",
+            "market": {
+                "market1": {"price": 4.00, "location": "Aisle 5"},
+                "market2": {"price": 4.25, "location": "International Foods"}
+            },
+            "description": "A bag of long-grain white rice."
+        },
+        "Id_8": {
+            "name": "Pasta",
+            "favorite": false,
+            "hated": false,
+            "image_src": "assets/pasta.jpg",
+            "market": {
+                "market1": {"price": 1.50, "location": "Aisle 5"},
+                "market2": {"price": 1.75, "location": "International Foods"}
+            },
+            "description": "A box of spaghetti."
+        },
+        "Id_9": {
+            "name": "Tomatoes",
+            "favorite": false,
+            "hated": false,
+            "image_src": "assets/tomatoes.jpg",
+            "market": {
+                "market1": {"price": 1.20, "location": "Produce"},
+                "market2": {"price": 1.30, "location": "Produce Section"}
+            },
+            "description": "A pound of ripe vine tomatoes."
+        },
+        "Id_10": {
+            "name": "Coffee",
+            "favorite": true,
+            "hated": false,
+            "image_src": "assets/coffee.jpg",
+            "market": {
+                "market1": {"price": 10.00, "location": "Aisle 4"},
+                "market2": {"price": 12.00, "location": "Coffee & Tea"}
+            },
+            "description": "A bag of dark roast coffee beans."
+        }
+    },
+    "shopping_lists": {
+        "List_1": {
+            "name": "Weekly Groceries",
+            "items": ["Id_1", "Id_2", "Id_3", "Id_4", "Id_5"]
+        },
+        "List_2": {
+            "name": "Dinner Party",
+            "items": ["Id_6", "Id_7", "Id_8", "Id_9", "Id_10"]
+        }
+    },
+    "Markets": {
+        "market1": {
+            "name": "SuperMart",
+            "location": "123 Main St"
+        },
+        "market2": {
+            "name": "Grocery World",
+            "location": "456 Elm St"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+arroz: 2
+oleo: 1
+azeite: 1
+feijao: 2
+leite: 4
+pao: 5
+batata: 3
+cebola: 3
